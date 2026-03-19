@@ -1,0 +1,16 @@
+#-----------------------------------------------------------
+# xsim v2021.2 (64-bit)
+# SW Build 3367213 on Tue Oct 19 02:47:39 MDT 2021
+# IP Build 3369179 on Thu Oct 21 08:25:16 MDT 2021
+# Start of session at: Wed Dec 10 18:26:55 2025
+# Process ID: 6974
+# Current directory: /home/student/jrutkowski/code/uec1-lab04/build/sim
+# Command line: xsim -source {xsim.dir/fsm_test/xsim_script.tcl}
+# Log file: /home/student/jrutkowski/code/uec1-lab04/build/sim/xsim.log
+# Journal file: /home/student/jrutkowski/code/uec1-lab04/build/sim/xsim.jou
+# Running On: cadence31, OS: Linux, CPU Frequency: 3979.492 MHz, CPU Physical cores: 4, Host memory: 16720 MB
+#-----------------------------------------------------------
+start_gui
+source xsim.dir/fsm_test/xsim_script.tcl
+source /student/jrutkowski/code/uec1-lab04/sim/fsm/commands.tcl
+close_sim

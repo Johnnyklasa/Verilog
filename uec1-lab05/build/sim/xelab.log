@@ -1,0 +1,17 @@
+Vivado Simulator v2021.2
+Copyright 1986-1999, 2001-2021 Xilinx, Inc. All Rights Reserved.
+Running: /home_local/Xilinx/Vivado/2021.2/bin/unwrapped/lnx64.o/xelab work.fsm_test -snapshot fsm_test -prj /student/jrutkowski/code/uec1-lab04/sim/fsm/fsm.prj -debug typical 
+Multi-threading is on. Using 6 slave threads.
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/student/jrutkowski/code/uec1-lab04/rtl/fsm.sv" into library work
+INFO: [VRFC 10-311] analyzing module fsm
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "/home/student/jrutkowski/code/uec1-lab04/sim/fsm/fsm_test.sv" into library work
+INFO: [VRFC 10-311] analyzing module fsm_test
+Starting static elaboration
+Pass Through NonSizing Optimizer
+Completed static elaboration
+Starting simulation data flow analysis
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling module work.fsm
+Compiling module work.fsm_test
+Built simulation snapshot fsm_test

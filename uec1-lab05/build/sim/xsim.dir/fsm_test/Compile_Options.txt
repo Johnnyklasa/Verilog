@@ -1,0 +1,1 @@
+"work.fsm_test" -snapshot "fsm_test" -prj "/student/jrutkowski/code/uec1-lab04/sim/fsm/fsm.prj" -debug "typical" 
